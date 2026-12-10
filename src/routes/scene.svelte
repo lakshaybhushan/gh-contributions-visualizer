@@ -4,7 +4,7 @@
 	import { tweened } from 'svelte/motion';
 	import { quadInOut } from 'svelte/easing';
 	import { Align, Grid, OrbitControls } from '@threlte/extras';
-	import type { Contributions } from '$lib/types';
+	import type { Contributions } from '#lib/types.js';
 
 	const scaleY = tweened(0, { duration: 2000, easing: quadInOut });
 
